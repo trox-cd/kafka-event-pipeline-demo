@@ -1,0 +1,13 @@
+# Root-level requirements for local development / tooling
+# Each service has its own requirements.txt used in Docker builds.
+
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# Consumer
+psycopg2-binary==2.9.9
+
+# Shared
+kafka-python==2.0.2
